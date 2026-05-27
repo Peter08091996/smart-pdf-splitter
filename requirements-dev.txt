@@ -1,0 +1,2 @@
+Pillow>=12,<13
+pyinstaller>=6.19,<7

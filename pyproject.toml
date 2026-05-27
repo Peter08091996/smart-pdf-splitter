@@ -1,0 +1,26 @@
+[project]
+name = "smart-pdf-splitter"
+version = "0.2.0"
+description = "A local GUI and CLI tool for intelligently splitting long PDFs into chapter-like chunks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-or-later"
+authors = [
+  { name = "Smart PDF Splitter contributors" }
+]
+dependencies = [
+  "PyMuPDF>=1.27,<2",
+  "openai>=1.58,<2"
+]
+
+[project.optional-dependencies]
+dev = [
+  "Pillow>=12,<13",
+  "pyinstaller>=6.19,<7"
+]
+
+[project.scripts]
+smart-pdf-splitter = "smart_pdf_splitter:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
